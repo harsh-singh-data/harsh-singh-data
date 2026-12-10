@@ -57,3 +57,19 @@ I build the data platforms, GenAI agents and analytics that a three-brand FMCG b
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 
 <sub>Work projects are shown as case studies: the code and data belong to my employer, so those repos explain the problem, design and results without them.</sub>
+
+<!--AUTO-->
+### Every project
+| Repo | What it covers | Results |
+|---|---|---|
+| [pulse-analytics-platform](https://github.com/harsh-singh-data/pulse-analytics-platform) | Two-company BI platform: ERP pipelines, data-quality gates, role-based reports, telemetry | 21 |
+| [ask-pulse-genai-agent](https://github.com/harsh-singh-data/ask-pulse-genai-agent) | Tool-using LLM agent on live sales data, with evals and guardrails | 5 |
+| [packsure-artwork-qc](https://github.com/harsh-singh-data/packsure-artwork-qc) | Computer-vision QC for packaging artwork: OCR, barcodes, change detection | 7 |
+| [supply-chain-sales-analytics](https://github.com/harsh-singh-data/supply-chain-sales-analytics) | Forecasting, lost demand, secondary vs primary, freight and truck fill, plus a runnable route solver | 10 |
+| [field-force-analytics-rdec](https://github.com/harsh-singh-data/field-force-analytics-rdec) | R-DEC field force: GPS travel pay, geofenced beats, route optimisation and claim audits for 200+ reps | 10 |
+| [quick-commerce-growth](https://github.com/harsh-singh-data/quick-commerce-growth) | Blinkit and Zepto: ads API automation, campaign scheduler, budget watch, ROI and inventory boards | 2 |
+| [sales-commercial-analytics](https://github.com/harsh-singh-data/sales-commercial-analytics) | Sales boards and report automation: decision board, sales flash, E-Com MIS, NPD tracking, AR hygiene | 12 |
+| [inventory-manufacturing-analytics](https://github.com/harsh-singh-data/inventory-manufacturing-analytics) | Stock coverage (CARE), stock norms, procurement, yield and packaging-loss analytics | 6 |
+| [del-monte-analytics](https://github.com/harsh-singh-data/del-monte-analytics) | Del Monte on Pulse: Azure SQL ERP boards for fill rate, inventory vs forecast and demand compliance | 3 |
+| [ai-agents-automation](https://github.com/harsh-singh-data/ai-agents-automation) | Multi-agent AI content council and browser agents | 2 |
+<!--/AUTO-->
