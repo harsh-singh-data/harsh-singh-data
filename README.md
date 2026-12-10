@@ -33,10 +33,10 @@ I build the data platforms, GenAI agents and analytics that a three-brand FMCG b
 ### Featured work
 | Project | What it is |
 |---|---|
-| [**Pulse – analytics platform**](https://github.com/harshsingh84604-collab/pulse-analytics-platform) | Two-company BI platform: ERP pipelines, data-quality gates, role-based reports, telemetry |
-| [**Ask Pulse – GenAI agent**](https://github.com/harshsingh84604-collab/ask-pulse-genai-agent) | Tool-using LLM agent that answers sales questions in plain English, with evals and guardrails |
-| [**PackSure – artwork QC**](https://github.com/harshsingh84604-collab/packsure-artwork-qc) | Desktop computer-vision app that checks packaging proofs: OCR, barcodes, change detection |
-| [**Supply-chain & sales analytics**](https://github.com/harshsingh84604-collab/supply-chain-sales-analytics) | Forecasting, lost-demand diagnostics, freight, route optimisation and field-force audits, plus a runnable route-solver demo |
+| [**Pulse – analytics platform**](https://github.com/harsh-singh-data/pulse-analytics-platform) | Two-company BI platform: ERP pipelines, data-quality gates, role-based reports, telemetry |
+| [**Ask Pulse – GenAI agent**](https://github.com/harsh-singh-data/ask-pulse-genai-agent) | Tool-using LLM agent that answers sales questions in plain English, with evals and guardrails |
+| [**PackSure – artwork QC**](https://github.com/harsh-singh-data/packsure-artwork-qc) | Desktop computer-vision app that checks packaging proofs: OCR, barcodes, change detection |
+| [**Supply-chain & sales analytics**](https://github.com/harsh-singh-data/supply-chain-sales-analytics) | Forecasting, lost-demand diagnostics, freight, route optimisation and field-force audits, plus a runnable route-solver demo |
 
 ### Toolbox
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
