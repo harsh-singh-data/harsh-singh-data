@@ -16,6 +16,20 @@ I build the data platforms, GenAI agents and analytics that a three-brand FMCG b
 - **Data Analytics Intern, Piramal Pharma** · Jul – Dec 2025.
 - **B.E. (Hons.) Electronics & Instrumentation, BITS Pilani** · CGPA 7.80 · JEE Main 98.2 percentile · Flipkart GRID 5.0 Round 2 (of 150,000+).
 
+### ⭐ Spotlight: Shelf-Price Vision AI
+> **1,600 store shelf photos a day, checked for the right promo price, at almost zero cost.**
+
+| 42% → 97% | 9 readers benchmarked | ~0 ₹ per photo |
+|:---:|:---:|:---:|
+| photos decided: old pipeline vs Gemini on a 200-photo answer key | OCR, Gemini, free APIs and open Qwen/Gemma models on one test set | free-tier cascade + 30 h/week GPU fallback |
+
+```mermaid
+flowchart LR
+  P[1,600 photos / night] --> O[OCR settles ~40%] --> E[Excel for the MT team]
+  P --> H[Hard ones] --> G[Gemini] --> F[Free backup] --> K[Open model on free GPU] --> E
+```
+👉 [**Read the case study**](https://github.com/harsh-singh-data/shelf-price-vision-ai)
+
 ### Impact in numbers
 | | |
 |---|---|
@@ -33,6 +47,7 @@ I build the data platforms, GenAI agents and analytics that a three-brand FMCG b
 ### Featured work
 | Project | What it is |
 |---|---|
+| [**Shelf-Price Vision AI**](https://github.com/harsh-singh-data/shelf-price-vision-ai) | OCR + vision-LLM cascade that checks promo prices on 1,600 shelf photos a day |
 | [**Pulse – analytics platform**](https://github.com/harsh-singh-data/pulse-analytics-platform) | Two-company BI platform: ERP pipelines, data-quality gates, role-based reports, telemetry |
 | [**Ask Pulse – GenAI agent**](https://github.com/harsh-singh-data/ask-pulse-genai-agent) | Tool-using LLM agent that answers sales questions in plain English, with evals and guardrails |
 | [**PackSure – artwork QC**](https://github.com/harsh-singh-data/packsure-artwork-qc) | Desktop computer-vision app that checks packaging proofs: OCR, barcodes, change detection |
@@ -59,17 +74,50 @@ I build the data platforms, GenAI agents and analytics that a three-brand FMCG b
 <sub>Work projects are shown as case studies: the code and data belong to my employer, so those repos explain the problem, design and results without them.</sub>
 
 <!--AUTO-->
-### Every project
+### 🗺️ Map of my work
+```text
+harsh-singh-data
+├── 🤖 AI, GenAI & computer vision
+│   ├── shelf-price-vision-ai  (7 results)
+│   ├── ask-pulse-genai-agent  (6 results)
+│   ├── packsure-artwork-qc  (7 results)
+│   └── ai-agents-automation  (2 results)
+├── 📈 Business & commercial analytics
+│   ├── sales-commercial-analytics  (13 results)
+│   ├── quick-commerce-growth  (2 results)
+│   └── del-monte-analytics  (4 results)
+├── 🚚 Supply chain & operations
+│   ├── supply-chain-sales-analytics  (10 results)
+│   ├── inventory-manufacturing-analytics  (6 results)
+│   └── field-force-analytics-rdec  (11 results)
+└── 🏗️ Data engineering & BI platforms
+    └── pulse-analytics-platform  (23 results)
+```
+
+### 🤖 AI, GenAI & computer vision
 | Repo | What it covers | Results |
 |---|---|---|
-| [pulse-analytics-platform](https://github.com/harsh-singh-data/pulse-analytics-platform) | Two-company BI platform: ERP pipelines, data-quality gates, role-based reports, telemetry | 23 |
-| [ask-pulse-genai-agent](https://github.com/harsh-singh-data/ask-pulse-genai-agent) | Tool-using LLM agent on live sales data, with evals and guardrails | 6 |
-| [packsure-artwork-qc](https://github.com/harsh-singh-data/packsure-artwork-qc) | Computer-vision QC: packaging artwork checks (OCR, barcodes, change detection) and shelf-price OCR on store photos | 14 |
-| [supply-chain-sales-analytics](https://github.com/harsh-singh-data/supply-chain-sales-analytics) | Forecasting, lost demand, secondary vs primary, freight and truck fill, plus a runnable route solver | 10 |
-| [field-force-analytics-rdec](https://github.com/harsh-singh-data/field-force-analytics-rdec) | R-DEC field force: GPS travel pay, geofenced beats, route optimisation and claim audits for 200+ reps | 11 |
-| [quick-commerce-growth](https://github.com/harsh-singh-data/quick-commerce-growth) | Blinkit and Zepto: ads API automation, campaign scheduler, budget watch, ROI and inventory boards | 2 |
-| [sales-commercial-analytics](https://github.com/harsh-singh-data/sales-commercial-analytics) | Sales boards and report automation: decision board, sales flash, E-Com MIS, NPD tracking, AR hygiene | 13 |
-| [inventory-manufacturing-analytics](https://github.com/harsh-singh-data/inventory-manufacturing-analytics) | Stock coverage (CARE), stock norms, procurement, yield and packaging-loss analytics | 6 |
-| [del-monte-analytics](https://github.com/harsh-singh-data/del-monte-analytics) | Del Monte on Pulse: Azure SQL ERP boards for fill rate, inventory vs forecast and demand compliance | 4 |
-| [ai-agents-automation](https://github.com/harsh-singh-data/ai-agents-automation) | Multi-agent AI content council and browser agents | 2 |
+| [**shelf-price-vision-ai**](https://github.com/harsh-singh-data/shelf-price-vision-ai) | Vision AI that checks promo prices on 1,600 store shelf photos a day: OCR + vision-LLM cascade, 9-model benchmark, free-GPU fallback | 7 |
+| [**ask-pulse-genai-agent**](https://github.com/harsh-singh-data/ask-pulse-genai-agent) | Tool-using LLM agent on live sales data, with evals and guardrails | 6 |
+| [**packsure-artwork-qc**](https://github.com/harsh-singh-data/packsure-artwork-qc) | Computer-vision QC: packaging artwork checks (OCR, barcodes, change detection) and shelf-price OCR on store photos | 7 |
+| [**ai-agents-automation**](https://github.com/harsh-singh-data/ai-agents-automation) | Multi-agent AI content council and browser agents | 2 |
+
+### 📈 Business & commercial analytics
+| Repo | What it covers | Results |
+|---|---|---|
+| [**sales-commercial-analytics**](https://github.com/harsh-singh-data/sales-commercial-analytics) | Sales boards and report automation: decision board, sales flash, E-Com MIS, NPD tracking, AR hygiene | 13 |
+| [**quick-commerce-growth**](https://github.com/harsh-singh-data/quick-commerce-growth) | Blinkit and Zepto: ads API automation, campaign scheduler, budget watch, ROI and inventory boards | 2 |
+| [**del-monte-analytics**](https://github.com/harsh-singh-data/del-monte-analytics) | Del Monte on Pulse: Azure SQL ERP boards for fill rate, inventory vs forecast and demand compliance | 4 |
+
+### 🚚 Supply chain & operations
+| Repo | What it covers | Results |
+|---|---|---|
+| [**supply-chain-sales-analytics**](https://github.com/harsh-singh-data/supply-chain-sales-analytics) | Forecasting, lost demand, secondary vs primary, freight and truck fill, plus a runnable route solver | 10 |
+| [**inventory-manufacturing-analytics**](https://github.com/harsh-singh-data/inventory-manufacturing-analytics) | Stock coverage (CARE), stock norms, procurement, yield and packaging-loss analytics | 6 |
+| [**field-force-analytics-rdec**](https://github.com/harsh-singh-data/field-force-analytics-rdec) | R-DEC field force: GPS travel pay, geofenced beats, route optimisation and claim audits for 200+ reps | 11 |
+
+### 🏗️ Data engineering & BI platforms
+| Repo | What it covers | Results |
+|---|---|---|
+| [**pulse-analytics-platform**](https://github.com/harsh-singh-data/pulse-analytics-platform) | Two-company BI platform: ERP pipelines, data-quality gates, role-based reports, telemetry | 23 |
 <!--/AUTO-->
