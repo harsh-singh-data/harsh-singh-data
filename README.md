@@ -1,4 +1,5 @@
 <h1 align="center">Harsh Singh</h1>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&center=true&vCenter=true&width=620&lines=Data+%26+AI+Engineer;GenAI+agents+on+live+sales+data;Vision+AI+on+1%2C600+shelf+photos+a+day;Analytics+for+a+three-brand+FMCG+business" alt="typing"></p>
 <p align="center"><b>Data & AI Engineer · Business Analytics</b><br>
 I build the data platforms, GenAI agents and analytics that a three-brand FMCG business (Sundrop, Act II, Del Monte) runs on.</p>
 
@@ -8,6 +9,11 @@ I build the data platforms, GenAI agents and analytics that a three-brand FMCG b
 <img src="https://img.shields.io/badge/BITS%20Pilani-B.E.%20(Hons.)-1f6feb">
 <img src="https://img.shields.io/badge/Based%20in-Gurugram%2C%20India-2ea44f">
 </p>
+
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh-singh-data/harsh-singh-data/output/snake-dark.svg">
+<img alt="contribution snake" src="https://raw.githubusercontent.com/harsh-singh-data/harsh-singh-data/output/snake.svg">
+</picture></p>
 
 ---
 
@@ -75,23 +81,24 @@ flowchart LR
 
 <!--AUTO-->
 ### 🗺️ Map of my work
-```text
-harsh-singh-data
-├── 🤖 AI, GenAI & computer vision
-│   ├── shelf-price-vision-ai  (7 results)
-│   ├── ask-pulse-genai-agent  (6 results)
-│   ├── packsure-artwork-qc  (7 results)
-│   └── ai-agents-automation  (2 results)
-├── 📈 Business & commercial analytics
-│   ├── sales-commercial-analytics  (13 results)
-│   ├── quick-commerce-growth  (2 results)
-│   └── del-monte-analytics  (4 results)
-├── 🚚 Supply chain & operations
-│   ├── supply-chain-sales-analytics  (10 results)
-│   ├── inventory-manufacturing-analytics  (6 results)
-│   └── field-force-analytics-rdec  (11 results)
-└── 🏗️ Data engineering & BI platforms
-    └── pulse-analytics-platform  (23 results)
+```mermaid
+mindmap
+  root((Harsh Singh))
+    🤖 AI, GenAI & computer vision
+      shelf-price-vision-ai · 7 results
+      ask-pulse-genai-agent · 6 results
+      packsure-artwork-qc · 7 results
+      ai-agents-automation · 2 results
+    📈 Business & commercial analytics
+      sales-commercial-analytics · 13 results
+      quick-commerce-growth · 2 results
+      del-monte-analytics · 4 results
+    🚚 Supply chain & operations
+      supply-chain-sales-analytics · 10 results
+      inventory-manufacturing-analytics · 6 results
+      field-force-analytics-rdec · 11 results
+    🏗️ Data engineering & BI platforms
+      pulse-analytics-platform · 23 results
 ```
 
 ### 🤖 AI, GenAI & computer vision
