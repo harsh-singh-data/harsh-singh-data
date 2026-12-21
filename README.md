@@ -85,7 +85,7 @@ flowchart LR
 mindmap
   root((Harsh Singh))
     🤖 AI, GenAI & computer vision
-      shelf-price-vision-ai · 7 results
+      shelf-price-vision-ai · 8 results
       ask-pulse-genai-agent · 6 results
       packsure-artwork-qc · 7 results
       ai-agents-automation · 2 results
@@ -104,7 +104,7 @@ mindmap
 ### 🤖 AI, GenAI & computer vision
 | Repo | What it covers | Results |
 |---|---|---|
-| [**shelf-price-vision-ai**](https://github.com/harsh-singh-data/shelf-price-vision-ai) | Vision AI that checks promo prices on 1,600 store shelf photos a day: OCR + vision-LLM cascade, 9-model benchmark, free-GPU fallback | 7 |
+| [**shelf-price-vision-ai**](https://github.com/harsh-singh-data/shelf-price-vision-ai) | Vision AI that checks promo prices on 1,600 store shelf photos a day: OCR + vision-LLM cascade, 9-model benchmark, free-GPU fallback | 8 |
 | [**ask-pulse-genai-agent**](https://github.com/harsh-singh-data/ask-pulse-genai-agent) | Tool-using LLM agent on live sales data, with evals and guardrails | 6 |
 | [**packsure-artwork-qc**](https://github.com/harsh-singh-data/packsure-artwork-qc) | Computer-vision QC: packaging artwork checks (OCR, barcodes, change detection) and shelf-price OCR on store photos | 7 |
 | [**ai-agents-automation**](https://github.com/harsh-singh-data/ai-agents-automation) | Multi-agent AI content council and browser agents | 2 |
