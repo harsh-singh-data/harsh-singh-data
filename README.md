@@ -90,7 +90,7 @@ mindmap
       packsure-artwork-qc · 7 results
       ai-agents-automation · 2 results
     📈 Business & commercial analytics
-      sales-commercial-analytics · 13 results
+      sales-commercial-analytics · 14 results
       quick-commerce-growth · 2 results
       del-monte-analytics · 4 results
     🚚 Supply chain & operations
@@ -112,7 +112,7 @@ mindmap
 ### 📈 Business & commercial analytics
 | Repo | What it covers | Results |
 |---|---|---|
-| [**sales-commercial-analytics**](https://github.com/harsh-singh-data/sales-commercial-analytics) | Sales boards and report automation: decision board, sales flash, E-Com MIS, NPD tracking, AR hygiene | 13 |
+| [**sales-commercial-analytics**](https://github.com/harsh-singh-data/sales-commercial-analytics) | Sales boards and report automation: decision board, sales flash, E-Com MIS, NPD tracking, AR hygiene | 14 |
 | [**quick-commerce-growth**](https://github.com/harsh-singh-data/quick-commerce-growth) | Blinkit and Zepto: ads API automation, campaign scheduler, budget watch, ROI and inventory boards | 2 |
 | [**del-monte-analytics**](https://github.com/harsh-singh-data/del-monte-analytics) | Del Monte on Pulse: Azure SQL ERP boards for fill rate, inventory vs forecast and demand compliance | 4 |
 
